@@ -14,6 +14,10 @@ Usage:
 
 import os
 import sys
+
+# Prevent Windows Application Control from blocking orjson DLL
+sys.modules["orjson"] = None
+
 import io
 import time
 import base64
